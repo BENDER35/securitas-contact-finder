@@ -208,4 +208,4 @@ Este proyecto no está afiliado oficialmente a Securitas. Los datos se recopilan
 
 ## Licencia
 
-MIT. Consulta [LICENSE](LICENSE).
+MIT. Consulta [LICENSE](LICENSE).# Securitas Contact Finder test
