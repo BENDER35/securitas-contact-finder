@@ -1,0 +1,13 @@
+#!/bin/bash
+# Launcher script for Securitas Contact Finder Java application
+
+PROJECT_DIR="/home/bender/Descargas/paginas_amarillas_securitas"
+
+# Try to run from the dist directory first, then fall back to classpath
+if [ -f "$PROJECT_DIR/java/dist/SecuritasContactos.jar" ]; then
+    exec java -jar "$PROJECT_DIR/java/dist/SecuritasContactos.jar" "$@"
+else
+    echo "Error: SecuritasContactos.jar not found in $PROJECT_DIR/java/dist/"
+    echo "Please build the project first: scripts/build.sh"
+    exit 1
+fi

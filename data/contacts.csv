@@ -1,0 +1,31 @@
+id,country_code,country,organization,category,name,service,phone,email,address,city,website,source_url,notes
+1,ES,Securitas ES,customer_service,Atención Madrid,912345678,info@securitas.es,Calle María de Marilar, 28,Madrid,securitas.es,Oficina principal Madrid
+2,ES,Securitas ES,customer_service,Atención Barcelona,900123456,barcelona@securitas.es,Calle Gran Via, 15,Barcelona,securitas.es,Oficina Barcelona
+3,ES,Securitas ES,customer_service,Atención Valencia,963498720,valencia@securitas.es,Calle del Mar, 15,Valencia,securitas.es,Oficina Valencia
+4,ES,Securitas ES,customer_service,Atención Sevilla,960543210,sevilla@securitas.es,Calle San Francisco, 2,Sevilla,securitas.es,Oficina Sevilla
+5,ES,Securitas ES,customer_service,Atención Málaga,952123456,malaga@securitas.es,Calle Larios, 10,Málaga,securitas.es,Oficina Málaga
+6,ES,Securitas ES,customer_service,Atención Bilbao,944123456,bilbao@securitas.es,Calle San Vicente, 5,Bilbao,securitas.es,Oficina Bilbao
+7,ES,Securitas ES,customer_service,Atención Murcia,968123456,Murcia@securitas.es,Calle Trapería, 12,Murcia,securitas.es,Oficina Murcia
+8,ES,Securitas ES,customer_service,Atención Palma,971123456,palma@securitas.es,Calle de la Universida, 1,Palma,securitas.es,Oficina Palma
+9,ES,Securitas ES,customer_service,Atención Las Palmas,928123456,laspalmas@securitas.es,Calle La Puntilla, 5,Las Palmas,securitas.es,Oficina Las Palmas
+10,ES,Securitas ES,customer_service,Atención Alicante,965123456,alicante@securitas.es,Calle Doctor Cid, 5,Alicante,securitas.es,Oficina Alicante
+11,ES,Securitas ES,customer_service,Atención Córdoba,957123456,cordoba@securitas.es,Calle de las Hermanas, 2,Córdoba,securitas.es,Oficina Córdoba
+12,ES,Securitas ES,customer_service,Atención Granada,958123456,granada@securitas.es,Calle Recogidas, 10,Granada,securitas.es,Oficina Granada
+13,ES,Securitas ES,customer_service,Atención Jerez,956123456,jerez@securitas.es,Calle Ponce de León, 1,Jerez,securitas.es,Oficina Jerez
+14,MX,Securitas MX,customer_service,Atención Ciudad de México,5512345678,cdmx@securitas.mx,Avenida Paseo de la Reforma, 500,Ciudad de México,securitas.mx,Oficina principal CDMX
+15,MX,Securitas MX,customer_service,Atención Guadalajara,3312345678,guadalajara@securitas.mx,Avenida Lopez Mateos, 1200,Guadalajara,securitas.mx,Oficina Guadalajara
+16,MX,Securitas MX,customer_service,Atención Monterrey,8112345678,monterrey@securitas.mx,Avenida Eugenio Garza Sada, 250,Monterrey,securitas.mx,Oficina Monterrey
+17,US,Securitas US,customer_service,Attention New York,2125551234,nyc@securitas.com,1555 Fifth Avenue, New York,NY,securitas.com,New York Office
+18,US,Securitas US,customer_service,Attention Los Angeles,3235551234,la@securitas.com,333 South Grand Avenue, Los Angeles,CA,securitas.com,Los Angeles Office
+19,US,Securitas US,customer_service,Attention Chicago,3125551234,chi@securitas.com,205 West Washington Street, Chicago,IL,securitas.com,Chicago Office
+20,Global,Securitas Global,investor_relations,Global Investor Relations,+442079406000,investor.relations@securitas.com,65 Haymarket, London,W1J 0AN,securitas.com,Global Corporate Office
+21,Global,Securitas Global,investor_relations,Global Security Operations,+18001234567,operations@securitas.com,123 Security Drive, global,securitas.com,Global Operations Center
+22,ES,Securitas ES,security,Security Systems,912345678,security@securitas.es,Calle Alcalá, 526,Madrid,securitas.es,Security Systems
+23,ES,Securitas ES,security,Corporate Security,912345678,corpsec@securitas.es,Calle Pozuelo, 10,Madrid,securitas.es,Corporate Security Division
+24,ES,Securitas ES,cash,Cash Services,900123456,cash@securitas.es,Calle del Prado, 77,Madrid,securitas.es,Cash Handling Services
+25,ES,Securitas ES,cash,Cash Management,912345678,cash.mgmt@securitas.es,Calle Serrano, 105,Madrid,securitas.es,Cash Management Division
+26,ES,Securitas ES,alarms,Alarm Monitoring,902123456,alarm@securitas.es,Calle Gran Via, 28,Madrid,securitas.es,Alarm Monitoring Center
+27,ES,Securitas ES,alarms,Fire Detection,912345678,fire@securitas.es,Calle Fuencarral, 41,Madrid,securitas.es,Fire Detection Systems
+28,ES,Securitas ES,people,Chief Executive,912345678,ceo@securitas.es,Paseo de la Castellana, 248,Madrid,securitas.es,CEO Securitas España
+29,ES,Securitas ES,people,Board Member,912345678,board@securitas.es,Constitución, 12,Madrid,securitas.es,Board Member
+30,ES,Securitas ES,people,Financial Director,912345678,finance@securitas.es,Calle Gran Vía, 74,Madrid,securitas.es,Financial Director
