@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("Buscador de datos de contacto y personas de referencia de Securitas")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+02ec1484eaf5373a249b81121334b06eb3a277b6")]
 [assembly: System.Reflection.AssemblyProductAttribute("PoliciaContactos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Securitas Contact Finder")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

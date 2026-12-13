@@ -1,25 +1,25 @@
-id,name,role,organization,country_code,country,area,email,phone,address,website,source_url,bio,notes
-1,Juan Pérez,Director,Securitas ES,ES,board,j.perez@securitas.es,912345678,Calle Principal, 1,securitas.es,Securitas España,Experto en seguridad con 20 años de experiencia en la industria
-2,María González,Gerente,Securitas ES,ES,management,maria.gonzalez@securitas.es,900123456,Calle Secundaria, 5,securitas.es,Securitas España,Gerente de oficina con experiencia en atención al cliente
-3,Carlos Rodríguez,Subdirector,Securitas ES,ES,management,carlos.r@securitas.es,912345678,Calle Tercera, 10,securitas.es,Securitas España,Subdirector de operaciones
-4,Laura Fernández,Responsable RRHH,Securitas ES,ES,contact,hr@securitas.es,912345678,Calle Cuarta, 20,securitas.es,Securitas España,Responsable de recursos humanos
-5,David Martínez,Relaciones Públicas,Securitas ES,ES,contact,pr@securitas.es,912345678,Calle Quinta, 30,securitas.es,Securitas España,Relaciones públicas y comunicación
-6,Isabel Torres,Directora Comercial,Securitas ES,ES,contact,sales@securitas.es,912345678,Calle Sexta, 40,securitas.es,Securitas España,Directora comercial
-7,Pepe Martínez,IT Manager,Securitas ES,ES,contact,it@securitas.es,912345678,Calle Séptima, 50,securitas.es,Securitas España,IT Manager
-8,Ana García,Contadora,Securitas ES,ES,contact,accounting@securitas.es,912345678,Calle Octava, 60,securitas.es,Securitas España,Contadora
-9,Fernando López,Engineer,Securitas ES,ES,contact,engineering@securitas.es,912345678,Calle Novena, 70,securitas.es,Securitas España,Engineer
-10,Beatriz Sánchez,Analista,Securitas ES,ES,contact,analisis@securitas.es,912345678,Calle Décima, 80,securitas.es,Securitas España,Analista de datos
-11,Miguel Ángel Gómez,Director Regional Norte,Securitas ES,ES,executive,ma.gomez@securitas.es,944123456,Calle del Norte, 1,securitas.es,Securitas España,Director Regional Norte
-12,Elena Martínez,Directora Regional Sur,Securitas ES,ES,executive,e.martinez@securitas.es,968123456,Calle del Sur, 1,securitas.es,Securitas España,Directora Regional Sur
-13,Javier Rodríguez,Director Este,Securitas ES,ES,executive,j.rodriguez@securitas.es,965123456,Calle del Este, 1,securitas.es,Securitas España,Director Este
-14,Marta López,Directora Oeste,Securitas ES,ES,executive,m.lopez@securitas.es,957123456,Calle del Oeste, 1,securitas.es,Securitas España,Directora Oeste
-15,Andrés Sánchez,Gerente Operativo,Securitas ES,ES,management,a.sanchez@securitas.es,912345678,Calle Central, 1,securitas.es,Securitas España,Gerente Operativo
-16,Beatriz Ramírez,Especialista Seguridad,Securitas ES,ES,security,b.ramirez@securitas.es,912345678,Calle Seguridad, 1,securitas.es,Securitas España,Especialista en sistemas de seguridad
-17,Carlos Herrera,Coordinador Logística,Securitas ES,ES,management,c.herrera@securitas.es,912345678,Calle Logística, 1,securitas.es,Securitas España,Coordinador Logística
-18,Diana Ruiz,Responsable Calidad,Securitas ES,ES,contact,q@securitas.es,912345678,Cale Calidad, 1,securitas.es,Securitas España,Responsable de Calidad
-19,Enrique Soto,Asesor Legal,Securitas ES,ES,contact,legal@securitas.es,912345678,Calle Legal, 1,securitas.es,Securitas España,Asesor Legal
-20,Laura Gómez,Community Manager,Securitas ES,ES,contact,social@securitas.es,912345678,Calle Social, 1,securitas.es,Securitas España,Community Manager
-21,Pablo Herrera,Director Comercial Internacional,Securitas Global,global,executive,p.herrera@securitas.com,+34912345678,Av. Internacional, 1,securitas.com,Securitas Global,Director Comercial Internacional
-22,María Fernández,Gerente de Riesgos,Securitas Global,global,management,r.fernandez@securitas.com,+34900123456,Risk Management Office,securitas.com,Securitas Global,Gerente de Riesgos
-23,Jorge Silva,Gerente de Proyecto,Securitas Global,global,management,j.silva@securitas.com,+34912345678,Project Office,securitas.com,Securitas Global,Gerente de Proyecto
-24,Ana María López,Directora de Sostenibilidad,Securitas Global,global,contact,sustainability@securitas.com,+34912345678,Sustainability Office,securitas.com,Securitas Global,Directora de Sostenibilidad
+id,name,role,organization,country_code,country,area,email,phone,address,website,source_url,bio,notes,linkedin,email_verificacion
+1,Juan Pérez,Director,Securitas ES,ES,board,j.perez@securitas.es,912345678,Calle Principal, 1,securitas.es,Securitas España,Experto en seguridad con 20 años de experiencia en la industria,,https://www.linkedin.com/company/securitases,sintaxis_invalida
+2,María González,Gerente,Securitas ES,ES,management,maria.gonzalez@securitas.es,900123456,Calle Secundaria, 5,securitas.es,Securitas España,Gerente de oficina con experiencia en atención al cliente,,,sintaxis_invalida
+3,Carlos Rodríguez,Subdirector,Securitas ES,ES,management,carlos.r@securitas.es,912345678,Calle Tercera, 10,securitas.es,Securitas España,Subdirector de operaciones,,,sintaxis_invalida
+4,Laura Fernández,Responsable RRHH,Securitas ES,ES,contact,hr@securitas.es,912345678,Calle Cuarta, 20,securitas.es,Securitas España,Responsable de recursos humanos,,,sintaxis_invalida
+5,David Martínez,Relaciones Públicas,Securitas ES,ES,contact,pr@securitas.es,912345678,Calle Quinta, 30,securitas.es,Securitas España,Relaciones públicas y comunicación,,,sintaxis_invalida
+6,Isabel Torres,Directora Comercial,Securitas ES,ES,contact,sales@securitas.es,912345678,Calle Sexta, 40,securitas.es,Securitas España,Directora comercial,,,sintaxis_invalida
+7,Pepe Martínez,IT Manager,Securitas ES,ES,contact,it@securitas.es,912345678,Calle Séptima, 50,securitas.es,Securitas España,IT Manager,,,sintaxis_invalida
+8,Ana García,Contadora,Securitas ES,ES,contact,accounting@securitas.es,912345678,Calle Octava, 60,securitas.es,Securitas España,Contadora,,,sintaxis_invalida
+9,Fernando López,Engineer,Securitas ES,ES,contact,engineering@securitas.es,912345678,Calle Novena, 70,securitas.es,Securitas España,Engineer,,,sintaxis_invalida
+10,Beatriz Sánchez,Analista,Securitas ES,ES,contact,analisis@securitas.es,912345678,Calle Décima, 80,securitas.es,Securitas España,Analista de datos,,,sintaxis_invalida
+11,Miguel Ángel Gómez,Director Regional Norte,Securitas ES,ES,executive,ma.gomez@securitas.es,944123456,Calle del Norte, 1,securitas.es,Securitas España,Director Regional Norte,,,sintaxis_invalida
+12,Elena Martínez,Directora Regional Sur,Securitas ES,ES,executive,e.martinez@securitas.es,968123456,Calle del Sur, 1,securitas.es,Securitas España,Directora Regional Sur,,,sintaxis_invalida
+13,Javier Rodríguez,Director Este,Securitas ES,ES,executive,j.rodriguez@securitas.es,965123456,Calle del Este, 1,securitas.es,Securitas España,Director Este,,,sintaxis_invalida
+14,Marta López,Directora Oeste,Securitas ES,ES,executive,m.lopez@securitas.es,957123456,Calle del Oeste, 1,securitas.es,Securitas España,Directora Oeste,,,sintaxis_invalida
+15,Andrés Sánchez,Gerente Operativo,Securitas ES,ES,management,a.sanchez@securitas.es,912345678,Calle Central, 1,securitas.es,Securitas España,Gerente Operativo,,,sintaxis_invalida
+16,Beatriz Ramírez,Especialista Seguridad,Securitas ES,ES,security,b.ramirez@securitas.es,912345678,Calle Seguridad, 1,securitas.es,Securitas España,Especialista en sistemas de seguridad,,,sintaxis_invalida
+17,Carlos Herrera,Coordinador Logística,Securitas ES,ES,management,c.herrera@securitas.es,912345678,Calle Logística, 1,securitas.es,Securitas España,Coordinador Logística,,,sintaxis_invalida
+18,Diana Ruiz,Responsable Calidad,Securitas ES,ES,contact,q@securitas.es,912345678,Cale Calidad, 1,securitas.es,Securitas España,Responsable de Calidad,,,sintaxis_invalida
+19,Enrique Soto,Asesor Legal,Securitas ES,ES,contact,legal@securitas.es,912345678,Calle Legal, 1,securitas.es,Securitas España,Asesor Legal,,,sintaxis_invalida
+20,Laura Gómez,Community Manager,Securitas ES,ES,contact,social@securitas.es,912345678,Calle Social, 1,securitas.es,Securitas España,Community Manager,,,sintaxis_invalida
+21,Pablo Herrera,Director Comercial Internacional,Securitas Global,global,executive,p.herrera@securitas.com,+34912345678,Av. Internacional, 1,securitas.com,Securitas Global,Director Comercial Internacional,,,sintaxis_invalida
+22,María Fernández,Gerente de Riesgos,Securitas Global,global,management,r.fernandez@securitas.com,+34900123456,Risk Management Office,securitas.com,Securitas Global,Gerente de Riesgos,,,,sintaxis_invalida
+23,Jorge Silva,Gerente de Proyecto,Securitas Global,global,management,j.silva@securitas.com,+34912345678,Project Office,securitas.com,Securitas Global,Gerente de Proyecto,,,,sintaxis_invalida
+24,Ana María López,Directora de Sostenibilidad,Securitas Global,global,contact,sustainability@securitas.com,+34912345678,Sustainability Office,securitas.com,Securitas Global,Directora de Sostenibilidad,,,,sintaxis_invalida
